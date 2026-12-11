@@ -12,20 +12,20 @@
 
 <!-- contact -->
 <p>
-	<!-- <a href="https://www.linkedin.com/in/tirth-chaudhari-b1aa85368/" target="_blank">
+ <!-- <a href="https://www.linkedin.com/in/tirth-chaudhari-b1aa85368/" target="_blank">
 		<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 	</a> -->
-	<!-- <a href="https://twitter.com/">
+ <!-- <a href="https://twitter.com/">
 		<img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
 	</a> -->
   <a href="mailto:ctirth955@gmail.com">
-		<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-	</a>
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+ </a>
 <br>
 <!-- <a href="https://github.com/Tirth-955">
     <img src="https://komarev.com/ghpvc/?username=Tirth-955&style=flat-square">
 </a> -->
-	<!-- <a href="https://github.com/Tirth-955">
+ <!-- <a href="https://github.com/Tirth-955">
         <img height="20" src="https://img.shields.io/github/followers/Tirth-955?label=follow&logo=github" />
 	</a>
 	 <a href="https://github.com/Tirth-955">
@@ -103,6 +103,7 @@
 ![MongoDB](https://img.shields.io/badge/-MongoDB-13aa52?style=for-the-badge&logo=mongodb&logoColor=white)&nbsp;
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)&nbsp;
 ![PostgreSQL](https://img.shields.io/badge/postgresql-4169e1?style=for-the-badge&logo=postgresql&logoColor=white)&nbsp;
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)&nbsp;
 
 <!-- ![Firebase](https://img.shields.io/badge/firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black) -->
 
@@ -115,6 +116,7 @@
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white)&nbsp;
 ![VS Code](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)&nbsp;
 ![IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)&nbsp;
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)&nbsp;
 
 <!-- ![](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif) -->
 
@@ -125,11 +127,3 @@
 <!-- ![NumPy](https://img.shields.io/badge/Numpy-777BB4?style=for-the-badge&logo=numpy&logoColor=white) -->
 
 <!-- <hr> -->
-
-## 📊 GitHub Stats:
-
-<p align="center">
-  <!-- <img src="https://github-readme-stats.vercel.app/api?username=Tirth-955&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=false"/><br/> -->
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Tirth-955&theme=shadow_blue&hide_border=false"/><br/>
-  <!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tirth-955&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=false&layout=compact"/> -->
-</p>
